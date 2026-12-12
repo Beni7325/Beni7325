@@ -1,13 +1,15 @@
-BSc in Computer Science Engineering  
-Low level programmer with a background in C. Currently learning Rust and have some (basic) prior experience with C++.
+BSc in Computer Science and Engineering with an interest in low level programming, optimization and emulators.
 
 ---
 
 ## Projects
 
 - **[Beni Boy](https://github.com/Beni7325/Beni-Boy)** ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)  
-  Game Boy (DMG) emulator written in C with SDL2. Full Sharp LR35902 instruction set, PPU with background, window and sprites, and interrupts.  
-  Can run certain games like Tetris, Dr. Mario and Pokémon Red.
+  Game Boy (DMG) emulator written in C with SDL2. Full Sharp LR35902 instruction set, PPU with background, window and sprites, interrupts, and MBC1/MBC3 cartridges with battery saves.  
+  Passes Blargg's cpu_instrs and instr_timing and dmg-acid2, and runs games like Tetris, Dr. Mario and Pokémon Red.
+
+- **[Software Rasterizer](https://github.com/Beni7325/Software-Rasterizer)** ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)  
+  Multithreaded CPU rasterizer written in C11 that renders textured OBJ models, with programmable vertex and fragment shaders, clipping, tile binning and perspective correct interpolation.
 
 ---
 
